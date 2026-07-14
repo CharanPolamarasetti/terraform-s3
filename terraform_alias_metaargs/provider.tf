@@ -7,8 +7,11 @@ terraform {
   }
 }
 
+provider "aws" {
+  region = "us-east-2"
+}
 
 provider "aws" {
   region = "ap-south-2"
-  alias  = "hyderabad"
+  alias = "hyderabad"
 }
